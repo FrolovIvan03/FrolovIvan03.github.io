@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://frolovivan03.github.io/sitemap.xml
+Sitemap: https://ispdn_calc.github.io/sitemap.xml
